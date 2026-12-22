@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InstantJoy — Make more room for the things you love.</title>
+  <meta name="description" content="InstantJoy is a small, delightful companion that turns the time you get back into time for joy. Coming soon to iPhone.">
+  <meta name="theme-color" content="#FAF6EB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#223B45" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://instantjoy.ai/">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InstantJoy">
+  <meta property="og:title" content="InstantJoy — Make more room for the things you love.">
+  <meta property="og:description" content="InstantJoy is a small, delightful companion that turns the time you get back into time for joy. Coming soon to iPhone.">
+  <meta property="og:url" content="https://instantjoy.ai/">
+  <meta property="og:image" content="https://instantjoy.ai/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="An open glass vessel with softly glowing fireflies next to the headline: Make more room for the things you love.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="InstantJoy — Make more room for the things you love.">
+  <meta name="twitter:description" content="InstantJoy is a small, delightful companion that turns the time you get back into time for joy. Coming soon to iPhone.">
+  <meta name="twitter:image" content="https://instantjoy.ai/assets/og-image.png">
+  <meta name="twitter:image:alt" content="An open glass vessel with softly glowing fireflies next to the headline: Make more room for the things you love.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,50,300..400&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-mark" href="/" aria-label="InstantJoy home">InstantJoy<sup>™</sup></a>
+  </header>
+
+  <main class="page-main">
+    <div id="redirect-notice" class="redirect-notice" role="status" aria-live="polite" hidden>
+      Taking you to Instagram…
+      <a href="https://www.instagram.com/instantjoy.ai" data-instagram-link>Open Instagram</a>
+    </div>
+
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="vessel-wrap">
+        <svg
+          class="vessel-svg"
+          viewBox="0 0 260 300"
+          width="260"
+          height="300"
+          role="img"
+          aria-labelledby="vessel-title vessel-desc"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <title id="vessel-title">Open glass vessel with fireflies</title>
+          <desc id="vessel-desc">A delicate line drawing of an open glass vessel with ten softly glowing fireflies drifting inside and above the mouth.</desc>
+          <defs>
+            <linearGradient id="glass-tint" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="var(--vessel-fill-top)" />
+              <stop offset="100%" stop-color="var(--vessel-fill-bottom)" />
+            </linearGradient>
+
+            <radialGradient id="ambient-glow" cx="50%" cy="62%" r="42%">
+              <stop offset="0%" stop-color="#F2C438" stop-opacity="0.34" />
+              <stop offset="55%" stop-color="#FFF2C5" stop-opacity="0.14" />
+              <stop offset="100%" stop-color="#F2C438" stop-opacity="0" />
+            </radialGradient>
+
+            <radialGradient id="firefly-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFF2C5" stop-opacity="0.95" />
+              <stop offset="32%" stop-color="#F2C438" stop-opacity="0.62" />
+              <stop offset="68%" stop-color="#F2C438" stop-opacity="0.18" />
+              <stop offset="100%" stop-color="#F2C438" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- Soft warm glow behind and inside the vessel -->
+          <ellipse class="vessel-ambient" cx="130" cy="196" rx="76" ry="72" fill="url(#ambient-glow)" />
+
+          <!-- Subtle ground shadow -->
+          <ellipse cx="130" cy="276" rx="54" ry="6" fill="var(--vessel-stroke-soft)" opacity="0.18" />
+
+          <!-- Vessel translucent body fill -->
+          <path
+            d="M 90 92 C 92 108, 94 115, 78 135 C 58 160, 56 186, 58 216 C 60 250, 78 270, 130 270 C 182 270, 200 250, 202 216 C 204 186, 202 160, 182 135 C 166 115, 168 108, 170 92 Z"
+            fill="url(#glass-tint)"
+          />
+
+          <!-- Back arc of open vessel rim -->
+          <path
+            d="M 90 92 A 40 9 0 0 1 170 92"
+            fill="none"
+            stroke="var(--vessel-stroke-soft)"
+            stroke-width="1.35"
+            stroke-linecap="round"
+          />
+
+          <!-- Fireflies inside the vessel (7) -->
+          <g class="firefly ff-1">
+            <circle class="firefly-halo" cx="110" cy="226" r="18" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="110" cy="226" r="3.4" />
+          </g>
+          <g class="firefly ff-2">
+            <circle class="firefly-halo" cx="150" cy="216" r="15" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="150" cy="216" r="2.9" />
+          </g>
+          <g class="firefly ff-3">
+            <circle class="firefly-halo" cx="92" cy="194" r="14" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="92" cy="194" r="2.6" />
+          </g>
+          <g class="firefly ff-4">
+            <circle class="firefly-halo" cx="131" cy="186" r="20" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="131" cy="186" r="3.7" />
+          </g>
+          <g class="firefly ff-5">
+            <circle class="firefly-halo" cx="164" cy="174" r="14" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="164" cy="174" r="2.7" />
+          </g>
+          <g class="firefly ff-6">
+            <circle class="firefly-halo" cx="114" cy="152" r="16" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="114" cy="152" r="3.0" />
+          </g>
+          <g class="firefly ff-7">
+            <circle class="firefly-halo" cx="145" cy="134" r="13" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="145" cy="134" r="2.5" />
+          </g>
+
+          <!-- Vessel delicate glass outline (open mouth, no lid) -->
+          <path
+            d="M 90 92 C 92 108, 94 115, 78 135 C 58 160, 56 186, 58 216 C 60 250, 78 270, 130 270 C 182 270, 200 250, 202 216 C 204 186, 202 160, 182 135 C 166 115, 168 108, 170 92"
+            fill="none"
+            stroke="var(--vessel-stroke)"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+
+          <!-- Front arc of open vessel rim -->
+          <path
+            d="M 90 92 A 40 9 0 0 0 170 92"
+            fill="none"
+            stroke="var(--vessel-stroke)"
+            stroke-width="1.65"
+            stroke-linecap="round"
+          />
+
+          <!-- Subtle inner lip & thick glass base lines -->
+          <path
+            d="M 98 95 A 32 5.5 0 0 0 162 95"
+            fill="none"
+            stroke="var(--vessel-stroke-soft)"
+            stroke-width="1"
+            stroke-linecap="round"
+          />
+          <path
+            d="M 82 254 C 95 262, 165 262, 178 254"
+            fill="none"
+            stroke="var(--vessel-stroke-soft)"
+            stroke-width="1.15"
+            stroke-linecap="round"
+          />
+
+          <!-- Specular glass highlights -->
+          <path
+            d="M 74 156 C 66 174, 65 196, 68 220"
+            fill="none"
+            stroke="var(--vessel-highlight)"
+            stroke-width="1.6"
+            stroke-linecap="round"
+          />
+          <path
+            d="M 189 196 C 190 214, 187 230, 180 242"
+            fill="none"
+            stroke="var(--vessel-highlight)"
+            stroke-width="1.2"
+            stroke-linecap="round"
+          />
+
+          <!-- Fireflies drifting above the open mouth (3) -->
+          <g class="firefly ff-8">
+            <circle class="firefly-halo" cx="122" cy="68" r="15" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="122" cy="68" r="2.9" />
+          </g>
+          <g class="firefly ff-9">
+            <circle class="firefly-halo" cx="152" cy="46" r="13" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="152" cy="46" r="2.5" />
+          </g>
+          <g class="firefly ff-10">
+            <circle class="firefly-halo" cx="104" cy="30" r="11" fill="url(#firefly-glow)" />
+            <circle class="firefly-core" cx="104" cy="30" r="2.2" />
+          </g>
+        </svg>
+      </div>
+
+      <h1 id="hero-headline" class="hero-headline">Make more room for the things you love.</h1>
+
+      <p class="hero-subline">InstantJoy is a small, delightful companion that turns the time you get back into time for joy. Coming soon to iPhone.</p>
+
+      <div class="cta-group">
+        <a class="btn-primary" href="https://www.instagram.com/instantjoy.ai" data-instagram-link>Watch on Instagram</a>
+        <a class="secondary-link" href="https://www.instagram.com/instantjoy.ai" data-instagram-link>Follow along for early access</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-line">
+      <span>© 2026 Emgee Designs, LLC</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="/privacy/">Privacy</a>
+    </p>
+    <p class="footer-tm">InstantJoy™.</p>
+  </footer>
+
+  <script src="/config.js" defer></script>
+</body>
+</html>
